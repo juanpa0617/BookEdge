@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, Outlet } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import { AuthProvider } from "./context/AuthContext";
+import { AuthProvider } from "./context/authContext";
 import MainLayout from "./components/layout/navbar/MainLayout";
 import AdminLayout from "./components/layout/sidebarAdmin/adminLayout";
 import ProtectedRoute from "./ProtectedRutes";
@@ -13,7 +13,7 @@ import RecoveryPassword from "./components/features/componentAuth/recoveryPasswo
 import DashboardManagement from "./components/features/componentDashboard/main";
 import TableUser from "./components/features/componentClients/tableClients";
 import Customer from "./components/features/componentCustomer/customer";
-import ComponentConfort from "./components/features/componentConfort/ComponentConfort";
+import ComponentConfort from "./components/features/componentConfort/componentConfort";
 import CreateServices from "./components/features/componentService/createServices";
 import CreateConfig from "./components/features/componenetConfig/createConfig";
 import CabinsPage from "./components/features/componentCabins/CardCabin";

@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from "react";
-import { useAuth } from "../../../context/AuthContext";
+import { useAuth } from "../../../context/authContext";
 import { FiUser, FiSave, FiX } from "react-icons/fi";
 import { FaUserShield, FaUserEdit } from "react-icons/fa";
 import { FaCircleUser } from "react-icons/fa6";

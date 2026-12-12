@@ -1,5 +1,5 @@
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa";
-import "./Footer.css";
+import "./footer.css";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();

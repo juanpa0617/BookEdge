@@ -13,7 +13,7 @@ import {
   uploadBedroomImages,
   deleteBedroomImage,
   setPrimaryBedroomImage,
-} from "../../../services/BedroomService";
+} from "../../../services/bedroomService";
 import { toast } from "react-toastify";
 import { getComforts } from "../../../services/ComfortService";
 import api from "../../../services/api";

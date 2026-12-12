@@ -4,6 +4,7 @@ import "./PlanDetailClient.css";
 import { useState, useEffect } from "react";
 import { parseISO, format } from 'date-fns'
 import { es } from 'date-fns/locale'
+import { API_URL } from '../../config.js';
 
 const PlanDetail = ({ plan, isOpen, onClose }) => {
     const [planDetails, setPlanDetails] = useState(null);
@@ -50,7 +51,7 @@ const PlanDetail = ({ plan, isOpen, onClose }) => {
                             <div className="bookGEYS-plan-details-main-image-container">
                                 {planDetails.plan.image ? (
                                     <img
-                                        src={`http://localhost:3000${planDetails.plan.image}`}
+                                        src={`${API_URL}${planDetails.plan.image}`}
                                         alt={planDetails.plan.name}
                                         className="bookGEYS-plan-details-image"
                                     />

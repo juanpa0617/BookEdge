@@ -4,7 +4,7 @@ import React, { useEffect, useState, useCallback } from "react";
 import {
   getBedrooms,
   getBedroomImages,
-} from "../../../services/BedroomService";
+} from "../../../services/bedroomService";
 import BedroomDetailClient from "./BedroomDetails"; 
 import "../Cabins/CabinClient.css"; 
 import { Swiper, SwiperSlide } from "swiper/react";

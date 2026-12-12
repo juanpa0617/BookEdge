@@ -28,6 +28,7 @@ import { getAllPlans } from "../../../services/PlanService"
 import { toast } from "react-toastify";
 import { useAlert } from "../../../context/AlertContext";
 import "./PlanProgramed.css"
+import { API_URL } from '../../../config.js';
 
 const MONTHS_ES = [
     "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
@@ -568,7 +569,7 @@ const PlanProgramed = () => {
                                         {detailPlan.planDetails.image && (
                                             <div className="calendar-plan-detail-image">
                                                 <img
-                                                    src={`http://localhost:3000${detailPlan.planDetails.image}`}
+                                                    src={`${API_URL}${detailPlan.planDetails.image}`}
                                                     alt={detailPlan.planDetails.name}
                                                     onError={e => {
                                                         e.target.style.objectFit = "contain";

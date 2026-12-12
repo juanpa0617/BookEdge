@@ -7,6 +7,7 @@ import ViewDetail from './ViewDetail';
 import { useAlert } from "../../../context/AlertContext";
 import { toast } from "react-toastify";
 import "./Plancss.css";
+import { API_URL } from '../../../config.js';
 
 function Plan() {
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -157,7 +158,7 @@ function Plan() {
                             <div className="bookEdge-plans-card-image-container">
                                 {plan.image ? (
                                     <img
-                                        src={`http://localhost:3000${plan.image}`}
+                                        src={`${API_URL}${plan.image}`}
                                         alt={plan.name}
                                         className="bookEdge-plans-card-img"
                                         onError={handleImageError}

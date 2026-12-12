@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import {
   getBedrooms,
   getBedroomImages,
-} from "../../../services/BedroomService";
+} from "../../../services/bedroomService";
 import { X, ChevronLeft, ChevronRight, Users, CheckCircle } from "lucide-react";
 import api from "../../../services/api";
 

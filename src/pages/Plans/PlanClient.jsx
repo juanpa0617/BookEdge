@@ -5,13 +5,14 @@ import { useNavigate } from "react-router-dom"
 import { Swiper, SwiperSlide } from "swiper/react"
 import { Navigation } from "swiper/modules"
 import { ChevronLeft, ChevronRight, Users, DollarSign } from "lucide-react"
-import { useAuth } from "../../context/AuthContext"
+import { useAuth } from "../../context/authContext"
 import { getAllProgramedPlans } from "../../services/PlanProgramed"
 import PlanDetail from "./PlanDetail"
 import { parseISO, format } from 'date-fns'
 import { es } from 'date-fns/locale'
 import "swiper/css"
 import "./PlanClient.css"
+import { API_URL } from '../../config.js';
 
 function EnhancedPlanClient() {
     const [plans, setPlans] = useState([])
@@ -159,7 +160,7 @@ function EnhancedPlanClient() {
                                 <div className="enhanced-plans-image-wrapper">
                                     {plan.Plan.image ? (
                                         <img
-                                            src={`http://localhost:3000${plan.Plan.image}`}
+                                            src={`${API_URL}${plan.Plan.image}`}
                                             alt={plan.Plan.name}
                                             className="enhanced-plans-image"
                                             loading="lazy"

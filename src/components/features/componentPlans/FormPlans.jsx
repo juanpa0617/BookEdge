@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react"
 import "./FormPlans.css"
 import { getCabinsPerCapacity, getServicesPerPlan, getBedroomsPerCapacity } from "../../../services/PlanService"
+import { API_URL } from '../../../config.js';
 
 // Función para calcular la capacidad total
 const calculateTotalCapacity = (cabins, bedrooms) => {
@@ -655,7 +656,7 @@ const FormPlans = ({ isOpen, onClose, onSave, planToEdit }) => {
                                                     localFormData.imageFile
                                                         ? URL.createObjectURL(localFormData.imageFile)
                                                         : (typeof localFormData.image === "string" && localFormData.image)
-                                                            ? `http://localhost:3000${localFormData.image}`
+                                                            ? `${API_URL}${localFormData.image}`
                                                             : "https://via.placeholder.com/220x160?text=Sin+imagen"
                                                 }
                                                 alt="Vista previa"

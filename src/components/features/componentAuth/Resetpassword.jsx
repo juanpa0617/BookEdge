@@ -2,7 +2,7 @@
 
 import { useNavigate, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react"; 
-import { resetPassword } from "../../../services/authService";
+import { resetPassword } from "../../../services/AuthService";
 import logo from "../../../assets/logo.png";
 import { IoEye, IoEyeOff } from "react-icons/io5";
 import { toast, ToastContainer } from "react-toastify";

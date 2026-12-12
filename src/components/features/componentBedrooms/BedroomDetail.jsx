@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { MdClose, MdPerson } from "react-icons/md";
 import "./BedroomDetails.css";
-import { getBedroomImages } from "../../../services/BedroomService";
+import { getBedroomImages } from "../../../services/bedroomService";
 import api from "../../../services/api";
 
 const BedroomDetail = ({ isOpen, onClose, bedroom, loading }) => {

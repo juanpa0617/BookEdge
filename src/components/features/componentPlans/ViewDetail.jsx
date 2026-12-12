@@ -1,5 +1,6 @@
 import React from 'react';
 import './ViewDetail.css';
+import { API_URL } from '../../../config.js';
 
 const ViewDetail = ({ plan, isOpen, onClose }) => {
     if (!isOpen || !plan) return null;
@@ -19,7 +20,7 @@ const ViewDetail = ({ plan, isOpen, onClose }) => {
                             <div className="bookEdge-planDetail-imageContainer">
                                 {plan.image ? (
                                     <img
-                                        src={`http://localhost:3000${plan.image}`}
+                                        src={`${API_URL}${plan.image}`}
                                         alt={plan.name}
                                         onError={e => {
                                             e.target.style.objectFit = "contain";

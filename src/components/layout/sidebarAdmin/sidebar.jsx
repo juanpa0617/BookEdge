@@ -21,9 +21,9 @@ import {
 } from "react-icons/lu";
 import { RiMenuFoldFill, RiMenuFold2Fill } from "react-icons/ri";
 
-import "./sidebar.css";
-import miLogoCompleto from "../../../assets/bookedge4.jpg";
-import { useAuth } from "../../../context/AuthContext";
+import "./Sidebar.css";
+import miLogoCompleto from "../../../assets/BookEdge4.jpg";
+import { useAuth } from "../../../context/authContext";
 import { MODULES, PRIVILEGES } from "../../../constants/permissions";
 
 const staticMenuItemsStructure = [

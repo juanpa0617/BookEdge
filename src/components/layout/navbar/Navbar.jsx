@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
-import { useAuth } from "../../../context/AuthContext";
+import { useAuth } from "../../../context/authContext";
 import logo from "../../../assets/logo.png";
 import "./Navbar.css"; 
 import Profile from "../../features/componentAuth/Profile"; 

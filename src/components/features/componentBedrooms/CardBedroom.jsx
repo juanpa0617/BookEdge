@@ -10,7 +10,7 @@ import {
   getBedroomById,
   deleteBedroom,
   getBedroomImages,
-} from "../../../services/BedroomService";
+} from "../../../services/bedroomService";
 import "./BedroomCard.css";
 import { toast } from "react-toastify"; // <--- IMPORTAR TOAST
 import { useAlert } from "../../../context/AlertContext"; // <--- IMPORTAR useAlert
